@@ -1,0 +1,27 @@
+# CRITICAL: Keys and Secrets
+# Never, ever commit your private keys!
+crypto_keys/
+*.pem
+
+# Dependencies
+# These are installed via `npm install` and should not be in version control
+node_modules/
+secure-file-client/node_modules/
+secure-file-server/node_modules/
+
+# React build output
+secure-file-client/build/
+
+# Environment variables
+.env
+.env.*
+*.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS-generated files
+.DS_Store
+Thumbs.db
